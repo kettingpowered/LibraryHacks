@@ -1,0 +1,13 @@
+{
+  "itemGroup.libraryhacks": "Example Mod Tab",
+  "block.libraryhacks.example_block": "Example Block",
+  "item.libraryhacks.example_item": "Example Item",
+
+  "libraryhacks.configuration.title": "LibraryHacks Configs",
+  "libraryhacks.configuration.section.libraryhacks.common.toml": "LibraryHacks Configs",
+  "libraryhacks.configuration.section.libraryhacks.common.toml.title": "LibraryHacks Configs",
+  "libraryhacks.configuration.items": "Item List",
+  "libraryhacks.configuration.logDirtBlock": "Log Dirt Block",
+  "libraryhacks.configuration.magicNumberIntroduction": "Magic Number Text",
+  "libraryhacks.configuration.magicNumber": "Magic Number"
+}
